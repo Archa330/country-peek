@@ -1,0 +1,47 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #222;
+}
+
+.header__brand {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.header__nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.header__nav a:hover {
+  color: #00bcd4;
+}
+
+.home {
+  padding: 40px;
+  text-align: center;
+}
+
+.search-bar__input {
+  width: 320px;
+  max-width: 90%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.home__placeholder {
+  margin-top: 20px;
+  color: #555;
+}
+
+.not-found {
+  text-align: center;
+  padding: 60px;
+}
